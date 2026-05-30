@@ -13,7 +13,7 @@ A modern, fast, and user-friendly QR code generator built with React and Vite. G
 
 ## Demo
 
-Visit the live demo: [QR Code Generator](https://siranjeeviv26.github.io/QR-Generator)
+Visit the live demo: [QR Code Generator](https://qr-generator-three-omega.vercel.app/)
 
 ## Getting Started
 
